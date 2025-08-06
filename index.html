@@ -41,41 +41,42 @@
             </div>
         </section>
 
-        <section class="about-us" aria-labelledby="about-us-title">
-            <h2 id="about-us-title" class="visually-hidden">About Us Information</h2>
-            <div class="about-cards-container">
-                <article class="about-card">
-                    <img src="small-plant-pot.jpg" alt="A small potted plant with dark green leaves.">
-                    <h3>About Us</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                    <a href="#" aria-label="Learn more about us section one">Learn more about →</a>
-                </article>
-                <article class="about-card">
-                    <img src="another-small-plant-pot.jpg" alt="Another small plant in a pot, similar to the first.">
+        <section class="about" aria-labelledby="about-us-title">
+            <article class="about__card">
+                <img src="./assets/leafs2.png" alt="A small potted plant with dark green leaves.">
+                <div class="about__card__description">
                     <h3>About Us 2</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
                     <a href="#" aria-label="Learn more about us section two">Learn more about →</a>
-                </article>
-            </div>
+                </div>
+            </article>
+            <article class="about__card">
+                <img src="./assets/leafs2.png" alt="Another small plant in a pot, similar to the first.">
+                <div class="about__card__description">
+                    <h3>About Us 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" aria-label="Learn more about us section two">Learn more about →</a>
+                </div>
+            </article>
         </section>
 
         <section class="contact" aria-labelledby="contact-title">
-            <div class="contact-info">
-                <h2 id="contact-title">Contact Us</h2>
-                <p>Feel free to contact us and we will get back to you within 24 hours. Happy to help!</p>
-                <ul>
-                    <li><a href="tel:+380931234566">+380 93 12 34 566</a></li>
+            <div class="contact__info">
+                <h2>Contact Us</h2>
+                <p>Fill up the form and ur Team will get back to you within 24 hours. Happy to see your message!</p>
+                <ul class="contact__contact-data">
+                    <li><a href="tel:+380931234566">+380 93 15 32 456</a></li>
                     <li><a href="mailto:example@gmail.com">example@gmail.com</a></li>
-                    <li><address>Polkorma St, Lviv</address></li>
+                    <li><address>Pidmurma 5a, Lviv</address></li>
                 </ul>
-                <div class="social-links">
-                    <a href="#" aria-label="Visit our Facebook page"><span class="icon-facebook"></span></a>
-                    <a href="#" aria-label="Visit our Instagram page"><span class="icon-instagram"></span></a>
-                    <a href="#" aria-label="Visit our Twitter page"><span class="icon-twitter"></span></a>
+                <div class="contact__social">
+                    <a href="#" aria-label="Visit our Facebook page"><img src="./assets/facebook.svg" alt="facebook-icon">
+                    <a href="#" aria-label="Visit our Facebook page"><img src="./assets/facebook.svg" alt="facebook-icon">
+                    <a href="#" aria-label="Visit our Facebook page"><img src="./assets/facebook.svg" alt="facebook-icon">
                 </div>
             </div>
 
-            <form action="/submit-contact" method="post" class="contact-form">
+            <form action="/submit-contact" method="post" class="contact__form">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="first-name">First Name</label>
