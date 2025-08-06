@@ -135,42 +135,37 @@
 
     </main>
 
-    <hr>
-
-    <footer class="page-footer">
-        <div class="footer-container">
-            <div class="subscription-section">
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__top__subscription">
                 <h3>PlantMe</h3>
                 <p>Subscribe and be the first to know about our news and promotions.</p>
                 <form action="/subscribe" method="post" class="subscription-form">
-                    <label for="sub-email" class="visually-hidden">Email for newsletter</label>
                     <input type="email" id="sub-email" name="sub_email" placeholder="example@gmail.com" required aria-required="true">
                     <button type="submit" class="button">Subscribe</button>
                 </form>
             </div>
-            <div class="footer-links">
-                <nav aria-label="Footer Navigation">
-                    <h4>About Us</h4>
-                    <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Contact Us</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Site Map</a></li>
-                    </ul>
-                </nav>
-                <div class="footer-contact">
-                    <h4>Contacts</h4>
-                    <ul>
-                        <li><a href="tel:+560630720121">+56 063 072 0121</a></li>
-                        <li><a href="mailto:plantme.store@email.com">plantme.store@email.com</a></li>
-                    </ul>
-                    <div class="payment-methods" role="img" aria-label="Accepted payment methods">
-                        <span>VISA</span> <span>Mastercard</span>
-                    </div>
+            <nav aria-label="Footer Navigation" class="footer__top__links">
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </ul>
+            </nav>
+            <div class="footer__top__contact">
+                <h4>Contacts</h4>
+                <ul>
+                    <li><a href="tel:+560630720121">+56 063 072 0121</a></li>
+                    <li><a href="mailto:plantme.store@email.com">plantme.store@email.com</a></li>
+                </ul>
+                <div class="footer__top__payment" role="img" aria-label="Accepted payment methods">
+                    <img src="./assets/visa.svg" alt="visa-logo">
+                    <img src="./assets/mastercard.svg" alt="mastercard-logo">
                 </div>
             </div>
         </div>
-        <div class="footer-bottom">
+        <div class="footer__bottom">
             <p>&copy; 2022 PlantMe. All Rights Reserved.</p>
             <ul>
                 <li><a href="#">Privacy Policy</a></li>
