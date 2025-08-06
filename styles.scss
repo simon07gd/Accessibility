@@ -1,0 +1,85 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+:root {
+    --primary: #3A6150;
+    --primary-opacity: #3A6150B2;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 16px 64px 64px 24px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &__left {
+        display: flex;
+        align-items: center;
+    }
+
+    &__logo {
+        margin-right: 77px;
+    }
+
+    &__nav {
+        display: flex;
+        list-style: none;
+
+        li {      
+            height: 27px;
+            font-size: 18px;
+            padding: 0 16px;
+            
+            &:not(:first-child) {
+                border-left: 1px solid black;
+            }
+            
+            a {
+                text-decoration: none;
+                color: black;
+                display: flex;
+                align-items: center;
+            }
+        }
+    }
+
+    &__search {
+        display: flex;
+        height: 48px;
+
+        input[type="search"] {
+            border: 1px solid var(--primary);
+            border-right: none;
+            padding: 8px 12px;
+            width: 376px;
+        }
+        
+        input::placeholder {
+            font-size: 18px;
+            color: var(--primary-opacity);
+        }
+        
+        button {
+            background: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 8px 12px;
+            cursor: pointer;
+            color: #6c757d;
+        }
+    }
+}

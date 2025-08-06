@@ -3,9 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Accessible Landing Page</title>
+    <title>Accessible Plants</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+    <header class="header">
+        <div class="header__left">
+            <img class="header__logo" src="./assets/Logo.svg" alt="logo-icon">
+            <nav aria-label="Secondary Navigation">
+                <ul class="header__nav">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Site Map</a></li>
+                    <li><a href="#">Eng <img src="./assets/chevron-down.svg" alt="chevron-down-icon"></a></li>
+                </ul>
+            </nav>
+        </div>
+        <form action="/search" method="get" role="search" class="header__search">
+            <input type="search" id="search-input" name="q" placeholder="Search this site">
+            <button type="submit" aria-label="Submit search">
+                <img src="./assets/Search.svg" alt="search-icon">
+            </button>
+        </form>
+    </header>
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <h1 id="hero-title">Lorem ipsum dolor sit amet</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="#" class="button button-primary">Buy Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="./assets/leafs.png" alt="A close-up shot of a leaf.">
+            </div>
+        </section>
+
+        <section class="about-us" aria-labelledby="about-us-title">
+            <h2 id="about-us-title" class="visually-hidden">About Us Information</h2>
+            <div class="about-cards-container">
+                <article class="about-card">
+                    <img src="small-plant-pot.jpg" alt="A small potted plant with dark green leaves.">
+                    <h3>About Us</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" aria-label="Learn more about us section one">Learn more about →</a>
+                </article>
+                <article class="about-card">
+                    <img src="another-small-plant-pot.jpg" alt="Another small plant in a pot, similar to the first.">
+                    <h3>About Us 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt posuere eu. Pretium, nam tempor at. Nunc aliquam eu diam amet, sagittis, ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam eu, diam amet, sagittis, ultrices. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" aria-label="Learn more about us section two">Learn more about →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" aria-labelledby="contact-title">
+            <div class="contact-info">
+                <h2 id="contact-title">Contact Us</h2>
+                <p>Feel free to contact us and we will get back to you within 24 hours. Happy to help!</p>
+                <ul>
+                    <li><a href="tel:+380931234566">+380 93 12 34 566</a></li>
+                    <li><a href="mailto:example@gmail.com">example@gmail.com</a></li>
+                    <li><address>Polkorma St, Lviv</address></li>
+                </ul>
+                <div class="social-links">
+                    <a href="#" aria-label="Visit our Facebook page"><span class="icon-facebook"></span></a>
+                    <a href="#" aria-label="Visit our Instagram page"><span class="icon-instagram"></span></a>
+                    <a href="#" aria-label="Visit our Twitter page"><span class="icon-twitter"></span></a>
+                </div>
+            </div>
+
+            <form action="/submit-contact" method="post" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first_name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last_name" required aria-required="true">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" value="example@gmail.com" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+380 | XXX XXX XX XX">
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Interested in</legend>
+                    <input type="radio" id="ui-developer" name="interest" value="ui_developer">
+                    <label for="ui-developer">UI Developer</label>
+
+                    <input type="radio" id="uiux-designer" name="interest" value="uiux_designer">
+                    <label for="uiux-designer">UI/UX Designer</label>
+                    
+                    <input type="radio" id="accessibility-expert" name="interest" value="accessibility_expert">
+                    <label for="accessibility-expert">Accessibility Expert</label>
+
+                    <input type="radio" id="qa-engineer" name="interest" value="qa_engineer">
+                    <label for="qa-engineer">QA Engineer</label>
+
+                    <input type="radio" id="other" name="interest" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us..."></textarea>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="accept-terms" name="accept_terms" required aria-required="true">
+                    <label for="accept-terms">Accept the Terms</label>
+                </div>
+                 <div class="form-group checkbox-group">
+                    <input type="checkbox" id="accept-terms2" name="accept_terms2" required aria-required="true">
+                    <label for="accept-terms2">Accept the Terms 2</label>
+                </div>
+
+                <button type="submit" class="button">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer class="page-footer">
+        <div class="footer-container">
+            <div class="subscription-section">
+                <h3>PlantMe</h3>
+                <p>Subscribe and be the first to know about our news and promotions.</p>
+                <form action="/subscribe" method="post" class="subscription-form">
+                    <label for="sub-email" class="visually-hidden">Email for newsletter</label>
+                    <input type="email" id="sub-email" name="sub_email" placeholder="example@gmail.com" required aria-required="true">
+                    <button type="submit" class="button">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-links">
+                <nav aria-label="Footer Navigation">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Site Map</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h4>Contacts</h4>
+                    <ul>
+                        <li><a href="tel:+560630720121">+56 063 072 0121</a></li>
+                        <li><a href="mailto:plantme.store@email.com">plantme.store@email.com</a></li>
+                    </ul>
+                    <div class="payment-methods" role="img" aria-label="Accepted payment methods">
+                        <span>VISA</span> <span>Mastercard</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2022 PlantMe. All Rights Reserved.</p>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Language</a></li>
+            </ul>
+        </div>
+    </footer>
 </body>
 </html>
