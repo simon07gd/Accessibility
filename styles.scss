@@ -9,6 +9,7 @@
 :root {
     --primary: #3A6150;
     --primary-opacity: #3A6150B2;
+    --light-grey: #f6f6f6;
 }
 
 html {
@@ -18,11 +19,13 @@ html {
 body {
     max-width: 1440px;
     margin: 0 auto;
-    padding: 16px 64px 64px 24px;
     font-family: 'Outfit', sans-serif;
+    padding-top: 16px;
+    padding-bottom: 24px;
 }
 
 .header {
+    padding: 0 64px 16px 64px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -81,5 +84,41 @@ body {
             cursor: pointer;
             color: #6c757d;
         }
+    }
+}
+
+.hero {
+    background-color: var(--light-grey);
+    padding: 24px 64px 60px 64px;
+    display: flex;
+    align-items: center;
+
+    &__text {
+        h1 {
+            font-size: 48px;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        p { 
+            font-size: 14px;
+            margin-bottom: 36px;
+        }
+    }
+
+    &__button {
+        padding: 11px 63px;
+        background-color: var(--primary);
+        font-size: 18px;
+        color: white;
+        text-decoration: none;
+        margin: 0 auto;
     }
 }
