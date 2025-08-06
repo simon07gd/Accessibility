@@ -160,8 +160,11 @@ body {
 
 .contact {
     display: flex;
+    padding: 80px 64px 120px 64px;
+    background-color: var(--secondary);
 
     &__info {
+        background-color: white;
         display: flex;
         flex-direction: column;
         width: 425px;
@@ -215,5 +218,154 @@ body {
         margin-top: auto;
         display: flex;
         gap: 36px;
+    }
+
+    &__form {
+        background-color: white;
+        padding: 48px 20px;
+        position: relative;
+
+        .form-row {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 26px;
+
+            input {
+                border: 2px solid var(--primary);
+                width: 416px;
+                height: 44px;
+            }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+
+            textarea {
+                border: 2px solid var(--primary);
+                width: 850px;
+                height: 104px;
+                margin-bottom: 26px;
+            }
+        }
+
+        label {
+            color: black;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        button {
+            all: unset;
+            box-sizing: border-box;
+            position: absolute;
+            bottom: 48px;
+            right: 20px;
+            width: 196px;
+            height: 49px;
+            font-size: 18px;
+            color: white;
+            padding: 11px 30px;
+            background-color: var(--primary);
+            text-align: center;
+        }
+    }
+
+    .form-radio-group {
+        border: none;
+        padding: 0;
+        display: flex;
+        gap: 24px;
+        margin-bottom: 26px;
+    
+        input[type="radio"] {
+            opacity: 0;
+            position: absolute;
+            width: 0;
+            height: 0;
+        }
+    
+        label {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            padding-left: 30px;
+            font-size: 16px;
+            color: #333;
+            cursor: pointer;
+    
+            &:not(:first-child) {
+                margin-left: 24px;
+            }
+    
+            &::before {
+                content: '';
+                position: absolute;
+                left: 0;
+                
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                border: 2px solid #333;
+                transition: all 0.2s ease;
+            }
+        }
+    
+        input[type="radio"]:checked + label::before {
+          border-color: #3A6150;
+          background-color: #3A6150;
+            box-shadow: inset 0 0 0 4px #ffffff;
+        }
+    }
+    
+    .checkbox-group {
+        display: inline-block;
+        align-items: center;
+        margin-bottom: 10px;
+        margin-right: 48px;
+    
+        input[type="checkbox"] {
+            opacity: 0;
+            position: absolute;
+            width: 0;
+            height: 0;
+        }
+    
+      label {
+        position: relative;
+        padding-left: 30px;
+        font-size: 16px;
+        color: #333;
+        cursor: pointer;
+        line-height: 20px;
+    
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            
+            width: 20px;
+            height: 20px;
+            border: 2px solid #adb5bd;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+      }
+    
+        input[type="checkbox"]:checked + label::before {
+            background-color: #3A6150;
+            border-color: #3A6150;
+    
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    
+        input[type="checkbox"]:focus + label::before {
+            box-shadow: 0 0 0 3px rgba(58, 97, 80, 0.3);
+        }
     }
 }
